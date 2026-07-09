@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ko" class="motion-safe:scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="동네 카페 모카포트의 메뉴, 영업시간, 위치, 인스타그램을 소개하는 원페이지 홈페이지"
+    />
+    <title>모카포트 | 동네 카페</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cafe: {
+                bg: "#FFFFFF",
+                soft: "#F8F6F2",
+                surface: "#FBF8F3",
+                primary: "#4A3324",
+                dark: "#2E2118",
+                text: "#2B211B",
+                muted: "#7A6D63",
+                border: "#E8E1D8",
+                button: "#5A3B28",
+                buttonHover: "#3F2A1F",
+              },
+            },
+            fontFamily: {
+              sans: [
+                "Pretendard",
+                "Noto Sans KR",
+                "system-ui",
+                "-apple-system",
+                "BlinkMacSystemFont",
+                "sans-serif",
+              ],
+              serif: ["Noto Serif KR", "Nanum Myeongjo", "serif"],
+            },
+            boxShadow: {
+              card: "0 10px 24px rgba(42, 32, 24, 0.08)",
+              section: "0 14px 40px rgba(42, 32, 24, 0.06)",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-cafe-bg font-sans text-cafe-text antialiased">
+    <!-- 스티키 헤더 -->
+    <header
+      id="top"
+      class="sticky top-0 z-50 border-b border-cafe-border/70 bg-white/85 backdrop-blur"
+    >
+      <div
+        class="mx-auto flex h-16 w-[min(100%-32px,1200px)] items-center justify-between md:h-20 md:w-[min(100%-96px,1200px)]"
+      >
+        <a
+          href="#hero"
+          class="font-serif text-[22px] font-semibold text-cafe-dark outline-none focus-visible:ring-2 focus-visible:ring-cafe-primary"
+        >
+          모카포트
+        </a>
+        <nav
+          aria-label="주요 메뉴"
+          class="hidden items-center gap-11 text-[15px] font-medium text-cafe-dark md:flex"
+        >
+          <a class="transition hover:text-cafe-button focus-visible:outline-cafe-primary" href="#menu">메뉴</a>
+          <a class="transition hover:text-cafe-button focus-visible:outline-cafe-primary" href="#info">이용안내</a>
+          <a class="transition hover:text-cafe-button focus-visible:outline-cafe-primary" href="#instagram">
+            인스타그램
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- 히어로 섹션 -->
+      <section id="hero" class="relative min-h-[620px] scroll-mt-16 overflow-hidden md:min-h-[680px] md:scroll-mt-20">
+        <img
+          class="absolute inset-0 h-full w-full scale-105 object-cover brightness-105 contrast-110 saturate-110"
+          src="images/히어로섹션_이미지.jpeg"
+          alt="모카포트 카페 내부 전경"
+        />
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-cafe-dark/85 via-cafe-dark/50 to-cafe-dark/20 md:from-cafe-dark/78 md:via-cafe-dark/35 md:to-cafe-dark/5"
+        ></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-cafe-dark/55 via-transparent to-cafe-dark/15"></div>
+        <div
+          class="relative z-10 mx-auto w-[min(100%-32px,1200px)] pt-24 md:w-[min(100%-96px,1200px)] md:pt-36"
+        >
+          <p class="mb-5 text-sm font-semibold uppercase tracking-[0.18em] text-white/75">
+            Neighborhood Cafe
+          </p>
+          <h1 class="mb-6 font-serif text-6xl font-semibold leading-[1.05] text-white drop-shadow-sm md:text-8xl">
+            모카포트
+          </h1>
+          <p class="mb-9 max-w-xl text-lg leading-8 text-white/85 md:text-2xl md:leading-9">
+            동네에서 가장 편안한 한 잔과 디저트
+          </p>
+          <div class="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-7">
+            <a
+              class="inline-flex h-[52px] items-center justify-center rounded bg-cafe-button px-8 text-base font-semibold text-white transition hover:bg-cafe-buttonHover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cafe-primary"
+              href="#menu"
+            >
+              메뉴 보기
+            </a>
+            <a
+              class="text-base font-medium text-white/85 transition hover:text-white focus-visible:outline-white"
+              href="#info"
+            >
+              오시는 길 →
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 메뉴 섹션 -->
+      <section id="menu" class="scroll-mt-16 bg-white py-16 md:scroll-mt-20 md:py-[88px]">
+        <div class="mx-auto mb-11 w-[min(100%-32px,1200px)] text-center md:w-[min(100%-96px,1200px)]">
+          <h2 class="mb-3 text-[32px] font-semibold leading-tight text-cafe-text md:text-[34px]">
+            정성으로 준비한 메뉴
+          </h2>
+          <p class="text-base leading-7 text-cafe-muted">좋은 재료로 만든 음료와 디저트를 즐겨보세요.</p>
+        </div>
+        <div
+          class="mx-auto grid w-[min(100%-32px,1200px)] grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 md:w-[min(100%-96px,1200px)]"
+        >
+          <article class="overflow-hidden rounded-lg border border-cafe-border/70 bg-white shadow-card">
+            <img class="aspect-square w-full object-cover" src="images/아메리카노.jpeg" alt="아메리카노" />
+            <div class="flex min-h-[176px] flex-col p-6">
+              <p class="mb-2 text-sm font-semibold text-cafe-muted">커피</p>
+              <h3 class="mb-2 text-lg font-bold text-cafe-text">아메리카노</h3>
+              <p class="mb-5 flex-1 text-sm leading-6 text-cafe-muted">깊고 깔끔한 풍미의 블렌드 커피</p>
+              <p class="text-[17px] font-bold text-cafe-primary">4,500원</p>
+            </div>
+          </article>
+          <article class="overflow-hidden rounded-lg border border-cafe-border/70 bg-white shadow-card">
+            <img class="aspect-square w-full object-cover" src="images/카페라떼.jpeg" alt="하트 라떼아트가 있는 카페라떼" />
+            <div class="flex min-h-[176px] flex-col p-6">
+              <p class="mb-2 text-sm font-semibold text-cafe-muted">커피</p>
+              <h3 class="mb-2 text-lg font-bold text-cafe-text">카페라떼</h3>
+              <p class="mb-5 flex-1 text-sm leading-6 text-cafe-muted">부드러운 우유와 에스프레소의 조화</p>
+              <p class="text-[17px] font-bold text-cafe-primary">5,000원</p>
+            </div>
+          </article>
+          <article class="overflow-hidden rounded-lg border border-cafe-border/70 bg-white shadow-card">
+            <img class="aspect-square w-full object-cover" src="images/스콘.jpeg" alt="블루베리 스콘" />
+            <div class="flex min-h-[176px] flex-col p-6">
+              <p class="mb-2 text-sm font-semibold text-cafe-muted">디저트</p>
+              <h3 class="mb-2 text-lg font-bold text-cafe-text">블루베리 스콘</h3>
+              <p class="mb-5 flex-1 text-sm leading-6 text-cafe-muted">촉촉한 스콘과 상큼한 블루베리</p>
+              <p class="text-[17px] font-bold text-cafe-primary">4,800원</p>
+            </div>
+          </article>
+          <article class="overflow-hidden rounded-lg border border-cafe-border/70 bg-white shadow-card">
+            <img class="aspect-square w-full object-cover" src="images/딸기케익.jpeg" alt="딸기 생크림 케이크" />
+            <div class="flex min-h-[176px] flex-col p-6">
+              <p class="mb-2 text-sm font-semibold text-cafe-muted">디저트</p>
+              <h3 class="mb-2 text-lg font-bold text-cafe-text">딸기 생크림 케이크</h3>
+              <p class="mb-5 flex-1 text-sm leading-6 text-cafe-muted">신선한 딸기와 부드러운 생크림</p>
+              <p class="text-[17px] font-bold text-cafe-primary">6,300원</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 이용안내 및 지도 섹션 -->
+      <section id="info" class="scroll-mt-16 bg-white py-16 md:scroll-mt-20 md:py-[72px]">
+        <div
+          class="mx-auto grid w-[min(100%-32px,1200px)] grid-cols-1 items-center gap-9 rounded-lg border border-cafe-border bg-white p-6 shadow-section md:w-[min(100%-96px,1200px)] md:p-10 lg:grid-cols-[360px_1fr] lg:gap-16"
+        >
+          <div>
+            <p class="mb-4 text-sm font-semibold text-cafe-primary">이용 안내</p>
+            <p class="mb-8 text-3xl font-medium tracking-normal text-cafe-text">매일 10:00 - 21:00</p>
+            <div class="mb-7 h-px w-full bg-cafe-border"></div>
+            <p class="mb-2 text-sm font-semibold text-cafe-muted">주소</p>
+            <p class="mb-2 text-xl leading-8 text-cafe-text">서울 마포구 동교로 23길 45</p>
+            <p class="mb-7 text-sm text-cafe-muted">홍대입구역 1번 출구에서 도보 5분</p>
+            <a
+              class="inline-flex h-11 items-center justify-center rounded border border-cafe-primary bg-white px-6 text-[15px] font-semibold text-cafe-primary transition hover:bg-cafe-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cafe-primary"
+              href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC%20%EB%8F%99%EA%B5%90%EB%A1%9C%2023%EA%B8%B8%2045"
+              target="_blank"
+              rel="noreferrer"
+            >
+              네이버 지도에서 보기
+            </a>
+          </div>
+          <img class="h-[220px] w-full rounded-md object-cover md:h-[260px]" src="images/지도.jpg" alt="모카포트 위치 지도" />
+        </div>
+      </section>
+
+      <!-- 인스타그램 섹션 -->
+      <section id="instagram" class="scroll-mt-16 bg-white py-16 md:scroll-mt-20 md:py-[88px]">
+        <div
+          class="mx-auto grid w-[min(100%-32px,1200px)] grid-cols-1 items-center gap-9 rounded-lg bg-cafe-surface p-6 md:w-[min(100%-96px,1200px)] md:p-10 lg:grid-cols-[280px_1fr] lg:gap-12"
+        >
+          <div>
+            <p class="mb-3 text-[15px] text-cafe-dark">Instagram</p>
+            <h2 class="mb-7 text-3xl font-medium tracking-normal text-cafe-primary">@mokaport</h2>
+            <p class="mb-7 text-base leading-7 text-cafe-muted">
+              모카포트의 일상과 소식을<br />
+              인스타그램에서 만나보세요.
+            </p>
+            <a
+              class="inline-flex h-11 items-center justify-center rounded bg-cafe-button px-6 text-[15px] font-semibold text-white transition hover:bg-cafe-buttonHover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cafe-primary"
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              인스타그램 바로가기
+            </a>
+          </div>
+          <div class="grid grid-cols-2 gap-3.5 md:grid-cols-4">
+            <img class="aspect-square w-full rounded-md object-cover" src="images/히어로섹션_이미지.jpeg" alt="모카포트 카페 내부 전경" />
+            <img class="aspect-square w-full rounded-md object-cover" src="images/카페라떼.jpeg" alt="하트 라떼아트가 있는 카페라떼" />
+            <img class="aspect-square w-full rounded-md object-cover" src="images/스콘.jpeg" alt="블루베리 스콘" />
+            <img class="aspect-square w-full rounded-md object-cover" src="images/딸기케익.jpeg" alt="딸기 생크림 케이크" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 푸터 -->
+    <footer class="border-t border-cafe-border bg-cafe-soft">
+      <div
+        class="mx-auto grid w-[min(100%-32px,1200px)] grid-cols-1 gap-3 py-8 text-sm text-cafe-muted md:w-[min(100%-96px,1200px)] md:min-h-24 md:grid-cols-[1fr_auto_auto_auto] md:items-center md:gap-10 md:py-0 lg:gap-[72px]"
+      >
+        <strong class="font-serif text-[22px] font-semibold text-cafe-dark">모카포트</strong>
+        <span>서울 마포구 동교로 23길 45</span>
+        <span>매일 10:00 - 21:00</span>
+        <span>© 2024 모카포트. All rights reserved.</span>
+      </div>
+    </footer>
+  </body>
+</html>
